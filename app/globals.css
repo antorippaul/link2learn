@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  min-height: 100vh; 
+  margin: 0;
+}
+
+body {
+  color: #e2e8f0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-image: url('/samplebg.avif');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+::-webkit-scrollbar {
+  width: 9px; 
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.55);
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+
+.react-flow__renderer,
+.react-flow__pane {
+  background: transparent !important;
+}
+
+.react-flow__background {
+  background-color: transparent !important;
+}
+
+.react-flow__controls {
+  background: rgba(30, 41, 59, 0.85) !important;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 7px; /* odd radius looks more natural */
+}
+
+.react-flow__controls-button {
+  background: transparent !important;
+  border: none !important;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.18) !important;
+  color: #94a3b8 !important;
+}
+
+.react-flow__controls-button:hover {
+  background: rgba(148, 163, 184, 0.12) !important;
+  color: #fff !important;
+}
+
+.react-flow__minimap {
+  background: rgba(30, 41, 59, 0.75) !important;
+  border: 1px solid rgba(148, 163, 184, 0.25) !important;
+  border-radius: 7px !important;
+}
+
+.react-flow__edge-path {
+  stroke: rgba(139, 92, 246, 0.55);
+  stroke-width: 2.5;
+}
+
+.react-flow__edge.animated .react-flow__edge-path {
+  stroke-dasharray: 5 5;
+  animation: dashflow 15s linear infinite;
+}
+
+@keyframes dashflow {
+  to {
+    stroke-dashoffset: -200;
+  }
+}
+
+.react-flow__handle {
+  width: 6px !important;
+  height: 6px !important;
+  background: #8b5cf6 !important;
+  border: 2px solid #0f172a !important;
+}
+
+
+.l2l-node {
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.08) 0%, rgba(139, 92, 246, 0.12) 100%);
+  border: 1px solid rgba(139, 92, 246, 0.35);
+  border-radius: 11px;
+  padding: 11px 15px;
+  min-width: 160px;
+  max-width: 220px;
+  color: #f1f5f9;
+  transition: all 0.18s ease;
+}
+
+.l2l-node:hover {
+  border-color: rgba(139, 92, 246, 0.65);
+  transform: translateY(-1px) scale(1.015);
+}
+
+.l2l-node.selected {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 2.5px rgba(139, 92, 246, 0.35);
+}
